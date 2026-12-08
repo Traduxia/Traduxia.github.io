@@ -7,7 +7,7 @@ export const empresa = {
   nombre: 'Traduxia Idiomas',
   eslogan: 'Traducimos palabras, conservamos voces',
   descripcion:
-    'Traduxia Idiomas: traducimos palabras, conservamos voces. Agencia de traducción e interpretación en más de 30 idiomas. Pide presupuesto por WhatsApp.',
+    'Traduxia Idiomas: traducimos palabras, conservamos voces. Agencia de traducción e interpretación con variedad de idiomas y traductores especializados. Pide presupuesto por WhatsApp.',
 
   // Dominio y URLs absolutas (necesarias para SEO / Open Graph).
   // Sitio de GitHub Pages; cambiar cuando haya dominio propio.
