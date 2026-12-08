@@ -42,7 +42,7 @@ export const empresa = {
 // Enlaces de navegación (nav del Header y del Footer).
 export const enlaces = [
   { href: '#servicios', texto: 'Servicios' },
-  { href: '#nosotros', texto: 'Nosotros' },
+  { href: '#ejemplo', texto: 'Ejemplo' },
   { href: '#idiomas', texto: 'Idiomas' },
   { href: '#ubicacion', texto: 'Dónde estamos' },
   { href: '#contacto', texto: 'Contacto' },
